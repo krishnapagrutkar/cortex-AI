@@ -40,13 +40,13 @@ Cortex AI uses specialized agents coordinated through LangGraph and LangChain.
 
 The Search Agent combines retrieval with AI generation to provide context-aware responses.
 
-- Web data retrieval
-- Document retrieval
-- Semantic search
-- Embedding-based retrieval
-- Retrieval-Augmented Generation
-- Context-aware AI responses
-- Qdrant vector database
+-: Web data retrieval
+-: Document retrieval
+-: Semantic search
+-: Embedding-based retrieval
+-: Retrieval-Augmented Generation
+-: Context-aware AI responses
+-: Qdrant vector database
 
 ### 🧠 AI Memory
 
