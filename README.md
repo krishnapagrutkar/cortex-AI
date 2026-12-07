@@ -29,9 +29,9 @@ The system is designed around a scalable **microservices architecture**, with de
 
 Cortex AI uses specialized agents coordinated through LangGraph and LangChain.
 
-- **Chat Agent** —: Handles general conversational requests
-- **Search Agent** —: Retrieves and summarizes web information
-- **Coding Agent** —: Assists with code generation and development tasks
+- **Chat Agent** — Handles general conversational requests
+- **Search Agent** — Retrieves and summarizes web information
+- **Coding Agent** — Assists with code generation and development tasks
 - Intelligent routing between specialized agents
 - Conditional multi-agent workflows
 - Agent-to-agent workflow orchestration
